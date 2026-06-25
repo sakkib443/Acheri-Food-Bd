@@ -1,8 +1,6 @@
 *.log
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 /.codex
@@ -10,7 +8,6 @@
 /.idea
 /.nova
 /.phpunit.cache
-/.vscode
 /.zed
 /auth.json
 /node_modules
@@ -22,6 +19,11 @@
 /storage/pail
 # /vendor  — committed on purpose for cPanel git deploy (no Composer on the host)
 _ide_helper.php
+/_image_backups_orig
 Homestead.json
 Homestead.yaml
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
